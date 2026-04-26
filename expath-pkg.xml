@@ -1,0 +1,6 @@
+<package xmlns="http://expath.org/ns/pkg" name="http://rondiekon.nl/apps/band-app" abbrev="band-app" version="1.6.0" spec="1.0">
+    <title>Band-App</title>
+    <home>http://rondiekon.nl</home>
+    <dependency processor="http://exist-db.org" semver-min="5.0.0"/>
+    <dependency package="http://exist-db.org/html-templating"/>
+</package>

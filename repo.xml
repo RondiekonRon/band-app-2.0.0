@@ -1,0 +1,12 @@
+<meta xmlns="http://exist-db.org/xquery/repo">
+    <description>Band-App archief voor eXist-db met login, audio-upload, metadata en afspelen.</description>
+    <author>Rondiekon</author>
+    <website>http://rondiekon.nl</website>
+    <status>beta</status>
+    <license>MIT</license>
+    <copyright>false</copyright>
+    <type>application</type>
+    <target>band-app</target>
+    <prepare>pre-install.xql</prepare>
+    <finish>post-install.xql</finish>
+<deployed>2026-04-24T00:40:50.951+02:00</deployed></meta>
